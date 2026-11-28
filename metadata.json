@@ -1,0 +1,6 @@
+{
+  "name": "TakaTrack",
+  "description": "Personal expense and income tracker with BDT default currency, category organization, monthly summaries, charts, dark mode, and local Room persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
